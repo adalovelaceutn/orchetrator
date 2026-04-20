@@ -1,0 +1,27 @@
+# Core framework
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+
+# LangGraph / LangChain
+langgraph==0.2.60
+langchain==0.3.13
+langchain-core>=0.3.28,<0.4.0
+langchain-huggingface==0.1.2
+huggingface-hub>=0.27.1
+
+# HTTP async client (A2A + MCP)
+httpx==0.28.1
+asyncpg==0.30.0
+
+# Configuración
+pydantic==2.10.4
+pydantic-settings==2.7.0
+python-dotenv==1.0.1
+PyJWT==2.10.1
+passlib[bcrypt]==1.7.4
+
+# Tipado y utilidades
+typing-extensions==4.12.2
+
+# SSE streaming para /chat
+sse-starlette==2.1.3
